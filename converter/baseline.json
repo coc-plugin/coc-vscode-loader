@@ -1074,12 +1074,12 @@
   },
   "vscode-js-jsx-snippets": {
     "coc-convert.json": "1d9d4550d97306832a5844069a76b75e88fa313965fdb55e3322a7678366762f",
-    "package.json": "9bc997c45395b3753c260981b85c8dba741dafef9d6e12a01699f65081bc50bb",
+    "package.json": "857386a9647a596f94ffa28e3809ee84ba007848428d99aa078e349feb29f7a9",
     "snippets/javascript-snippets.json": "69f5b485fb721761579722070e273bd9f3672ff283dfbf203119ebaf60b1f5a4",
     "snippets/typescript-snippets.json": "b4a4428abd4071a0ab1d3d4c2ddd3d32359db4453af809acce5acbaece149cd8",
     "_source": {
       "repo": "skyran1278/js-jsx-snippets",
-      "commit": "5dc80e535367c1a021976e4af32d66bec4f892a3"
+      "commit": "7a40d23de26804d527638ae7ec0593eb54445ab7"
     }
   },
   "vscode-react-redux-react-router": {
