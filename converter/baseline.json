@@ -1057,10 +1057,10 @@
   },
   "vscode-es7-react-snippets": {
     "coc-convert.json": "c7962edc5b58c89d5465340a13265d8342135651113ccd15a1bb28721870318b",
-    "package.json": "8d3b152e3a9b18023178c271f4c90c4ec3b39830bed130ae3d6204916d68cce8",
+    "package.json": "b75fb8bc5964d3f2bd9cc5e467a3e2b55323e3e2d8bb14352ea1739092a117e5",
     "_source": {
       "repo": "r5n-labs/vscode-react-javascript-snippets",
-      "commit": "07f8c60079172f56b81df328e6a1f651063304ec"
+      "commit": "0a299aeca6882f935e89f624046c51530eea05dd"
     }
   },
   "vscode-react-native-redux-snippets": {
