@@ -10,11 +10,11 @@
   },
   "vscode-ruff": {
     "esbuild.mjs": "1824b5a1c3cc26b3c27ed84266c847429363adadbb86d3260369363a5d4f7aca",
-    "package.json": "231e8898862723a76c65d86d64cca419cbd8311b1a35678527950edb63015e26",
+    "package.json": "993347f495d0fc14a1b2c4b93986696e250bf8810f4c40830462f7e3484142ba",
     "src/index.ts": "f74d13153a7ff1d6dec532a0d434343198be020aa175f07e18266fa45edfcf5b",
     "_source": {
       "repo": "astral-sh/ruff-vscode",
-      "commit": "8d14823cf2be4b59d2d6d1d1e1ab68ecd5f1d12a"
+      "commit": "a71f41629f0877b93d9faa094cba126ff4d97595"
     }
   },
   "vscode-clangd": {
