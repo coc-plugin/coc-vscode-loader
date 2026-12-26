@@ -157,19 +157,19 @@
     }
   },
   "vscode-volar": {
-    "esbuild.mjs": "1b39e12f550648d7f674f7e9af5f71d32e3de4ed1e2089320e8c554ae7200398",
-    "package.json": "28237c3e84ecdde1de9e5d210f6d10059fbfcc0e49847cffa8bcb6316b7a01bf",
+    "esbuild.mjs": "f02cc4fd9f6dfc5d4f2bb087764a2e1a793396897d7487b7487187b3f973c0df",
+    "package.json": "9ada84647c046fe38efd787504b293b8b31b90c5203442c33607d6f2c8346eaf",
     "src/bridge.ts": "efaf15df49c70728f96ef8f907926ba274bf85514029233cabbb461b6e80de59",
-    "src/generated-meta.ts": "bdc5908ec8fc309370e8ae89476635d7959f45bd51f9988efd5c12c3dd3723af",
+    "src/generated-meta.ts": "5ef5bc9b4beddc852cfb2c8ace321a2f0d2e7786d68fbb96fe49cf1e1d050546",
     "src/index.ts": "ac63503067c7517c0329bd2dce1aa237bacf0b0768b088c162d4380eb54e72c8",
-    "src/patch-tsserver.ts": "ac81d24981624c21f9461145bba34ed0e6d92f100cc166fc8242f7cca0cbbb05",
+    "src/patch-tsserver.ts": "170ccf4af77beb8cad9a4ba3ea3438f4ed6ff6753f21f0b90e1332004b76e2bc",
     "src/rangeFormatting.ts": "ddfea084b75ca87c75d53ddb04159ad2727fd9416f25bcb55fe457244234533b",
-    "src/reactivityAnalysisPlugin.ts": "291dcdff967bfe9fe60434ab95d07c74cfea1d2d8494240cba8ef5941dba6335",
-    "src/registerModuleTransform.ts": "3d6827a55a55ea79cff689e441db4563f51dedc5b7cbe00d514e619b448b018b",
-    "src/welcome.ts": "bdb7fe441601673d896b563756edf6f827a40d1c1657ae0c3c9493b198908a65",
+    "src/reactivityAnalysisPlugin.ts": "6255e7a1045a2b5c2c91c11d2d9dc69a09b6e3b81b861fb5bee83b3bbe1c9552",
+    "src/registerModuleTransform.ts": "977eca93c46be256926ef7e35970a151148fc3e6aa055a8e464574aee8863d4b",
+    "src/welcome.ts": "55aac0c552d48186acc2e4e753999adb08051cdc44c9749f6e066cad5b1666fa",
     "_source": {
       "repo": "vuejs/language-tools",
-      "commit": "f2d92d3f1cb5513268fff358993f163e78d4821a"
+      "commit": "831bbefbb8773266d4e5c7fea2f7b5d97da4f2dd"
     }
   },
   "vscode-ng-language-service": {
