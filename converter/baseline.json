@@ -273,7 +273,7 @@
   },
   "vscode-lua": {
     "esbuild.mjs": "4699bb544128e6798fead66f88972e526ebb14691a58a90cc2ad86287c3cd0d0",
-    "package.json": "1eb0d95331a13fb3db643ad5cc1bc1c640607ce931ee64579def9d7acbe697af",
+    "package.json": "e06427df5a19df70246926067392e8bc0de5edb1a349f7cae5a88fee40878805",
     "src/addon_manager/commands/disable.ts": "f9a25b2f69e9bf8c3f5134f6c607aa1c5e58b3bea53403e22500a06550e4b0ae",
     "src/addon_manager/commands/enable.ts": "7502431b1d7b8a6938267bd57b66b96a8839dea245bb0556eb8d21a2b79f6797",
     "src/addon_manager/commands/getAddons.ts": "df59f3d8fccf9b3098a9c8e5c17d8cb4b7b5afcb2245aafa5581e954575d21f6",
@@ -290,7 +290,7 @@
     "src/addon_manager/registration.ts": "5bcf581e868400edd87bfa46d2a458eab4f985d8a24176e9a25e903e940c91f9",
     "src/addon_manager/services/addonManager.service.ts": "923aecfcd97b25196565e13f39b6f21cc37b49184e453c6b5a30368b88154721",
     "src/addon_manager/services/filesystem.service.ts": "e9b7af0e6e8ade539ec33eef9b1cc557fa699d3c8277ba71d9045c31793a4c4d",
-    "src/addon_manager/services/git.service.ts": "a9d0db184d6912c8a26c731c71613ec4daf2448270761b068e2198a4f9fcf9bf",
+    "src/addon_manager/services/git.service.ts": "a8b2be548fc0b6b4105e2f29e04335e0d68533f1fa5900d664341834649ce3c7",
     "src/addon_manager/services/logging/vsCodeLogFileTransport.ts": "0ef9e3a78a52896b1e388b72ec166f8de85a100124ef939cd0ef2ac34deca48f",
     "src/addon_manager/services/logging/vsCodeOutputTransport.ts": "2ffcbfa1374c6427ea5b23538dca6fdf04cb3603ec71b7014dbdd506a1d185e4",
     "src/addon_manager/services/logging.service.ts": "91de28cd3c925ad90a73cc921d660b7353832084966fe6207504ae2272cbe271",
@@ -298,14 +298,16 @@
     "src/addon_manager/services/string.service.ts": "f4dd1c37d708afccaa08cb78bc08b467ea66a53dc4ac10dfad8e56e4865c2974",
     "src/addon_manager/types/addon.d.ts": "e2dc72803bbaac1f486e91ac1d6ea6f4b35121bd8f3098363e966b0876044a09",
     "src/addon_manager/types/webvue.ts": "24148cd416384dc50f65a7eca0dbf455cd7be31fa0589ba2f90423d126cc757c",
-    "src/extension.ts": "e2c6c32c0d2c7f8667cc92e25b6642a42afbcc8d91571f2590d0b41be3b30a2b",
+    "src/exportDocument.ts": "a847bd2d016d8e898ac7c74d1893dd926427a615717d454093e8a90578454f56",
+    "src/extension.ts": "aaf019c1c16c1e989347271431c52a9e715853609eaa33f74c79acd233a55fde",
     "src/index.ts": "fc8c172bc90f5068dbfd17af8620b2b4277551822f7e070aa9d3d8e6a57b89ee",
-    "src/languageserver.ts": "be436c696c87b704f2bec8f766ec8af7ddb94b7479c1010d3651633651be225a",
+    "src/languageserver.ts": "1bb005ffc1029f3801e92e6c54afd3b62663b9a7589fc04e9567733b1aa635fb",
     "src/psi/psiViewer.ts": "a2fb12d633494a5691d346028e8ccc78a8c34d042e6c805c968d73e2dbd67ea5",
+    "src/v4Prompt.ts": "6a96072a2350bbaedc2f8ac3620e7ceabec2a7828be13a71d5d951c5c4f0fd6b",
     "src/vscode.proposed/editorHoverVerbosityLevel.d.ts": "d8f4989bded779c8e75fac0d54527634c44ad41f0647476f9100ee5faf57d5c0",
     "_source": {
       "repo": "sumneko/vscode-lua",
-      "commit": "76ad79d8bf3260a78ce6ab3d967e27c39261dc95"
+      "commit": "f97fa5a576bb77a1c3771f3cb53c09acb02a1734"
     }
   },
   "vscode-yaml": {
