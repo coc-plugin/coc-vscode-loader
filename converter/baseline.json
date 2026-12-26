@@ -1162,7 +1162,7 @@
   },
   "vscode-angular": {
     "coc-convert.json": "5565751d15f2827e46bee621795b5c62e6e8a7cfb797c00aeb77f9cbc86c21ba",
-    "package.json": "99d6ec870441deb68ee6f97e8d5cf9fb23a57537d48686b76239ef7c547f27fd",
+    "package.json": "38b20eebc866156aa400c0429785d853cc486523876a902d0e64020739784663",
     "snippets/dockerfile.json": "a387fbfde945cb4c53c098e273cd67679f702938535b5c68a050c93448978024",
     "snippets/html.json": "e0dcd1ec95523c1a73d969af6de241a56c754a153428c79ae327d175d103fd5e",
     "snippets/javascript.json": "6ef6318483c9e7206f172ff9871de710986843e52b1ba9389d721f5f70299067",
@@ -1170,7 +1170,7 @@
     "snippets/typescript.json": "06451642544002b9c26b376c20e74f4633f77382cc0f6e9fe14c1bb242a7318a",
     "_source": {
       "repo": "johnpapa/vscode-angular-snippets",
-      "commit": "6a438919d30cd8507b7096afc52ec65e16c3e7a7"
+      "commit": "820509f0c796babff9ee7a76865164ab484a2f51"
     }
   },
   "vscode-tinymist": {
