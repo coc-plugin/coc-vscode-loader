@@ -1601,11 +1601,11 @@
   },
   "vscode-awesome-flutter": {
     "coc-convert.json": "ff9d52b425b84c0eab59ba1b5149d487fa2e0b114a741130664564ab8dc2c426",
-    "package.json": "5fc41b13df34e866b06c524c28c41473219518b8aba292951a24826c90eece1c",
-    "snippets/snippets.json": "3a90688c436f302fc74519f613c2948adaf0523ebf353af19549a5cb70abb320",
+    "package.json": "e14311a7df4551b11a85066db320fad127a49ef4a0c58f1f28d36b65451d0566",
+    "snippets/snippets.json": "44ae3ebb25d4c5c93e6730cf147cdc89a5bb3d9f66e46298195a29c97f089c39",
     "_source": {
       "repo": "Neevash/awesome-flutter-snippets",
-      "commit": "48d4b8ba44dc0133c2299d9d810eceb5efa441a7"
+      "commit": "1d9275977ab2dc26fd592f6087a2f90060b444d4"
     }
   },
   "vscode-csharp": {
