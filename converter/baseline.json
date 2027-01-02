@@ -1535,11 +1535,11 @@
   },
   "vscode-bitbake": {
     "esbuild.mjs": "fd58c51b6dc77bf6f2a90df892fc19ef519ba133debaf7869732633b130b7aca",
-    "package.json": "e1325b1e3dfcc3f7b7cedf8b24680dd9b0080e2fa3f535030c2f4e978ae6db59",
+    "package.json": "455dcfa41c6db74870ec9c7e2f58c307f738679c6e26cd9059737565af17e3af",
     "src/index.ts": "8fc029419fa84eb9ad8b66f7f19ad92e32337d46a1141c03a3262b2a03b8779d",
     "_source": {
       "repo": "yoctoproject/vscode-bitbake",
-      "commit": "3010afc5ca0ce2d395265773479b3b4f32fbabd4"
+      "commit": "b600c5c74ec19dccb580a7e3a036b3955281c991"
     }
   },
   "vscode-php-awesome": {
