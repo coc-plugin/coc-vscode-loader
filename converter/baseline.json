@@ -19,11 +19,11 @@
   },
   "vscode-clangd": {
     "esbuild.mjs": "f26c1389529f37b0ca1d3e2bbfa049c260baf4fa2dffcf01af2683eeb1dce396",
-    "package.json": "a298e75aaea31689d30b16b42c0df6f4b6210719132cae05af8c382357f41d74",
+    "package.json": "0e0ed3979b866a54aeecb590d5f311fd48b2e7a8f5046851786521d79d3c19df",
     "src/index.ts": "4a6849dff08737c81dd8183b6821c8ecd2185aeeba2606b9ef11b354fc7b234b",
     "_source": {
       "repo": "clangd/vscode-clangd",
-      "commit": "c055d254f2767b48d224a502f5028d5d18e3f695"
+      "commit": "dcefb2aace3f8cab1c131ba5def73f35909cb3dc"
     }
   },
   "vscode-go": {
